@@ -36,6 +36,19 @@ _int_ rop
 
 
 ***
+# CreateSolidBrush
+```py
+def CreateSolidBrush(color: int) -> HBRUSH:
+    ...
+```
+## Description:
+Creates a new HBRUSH with the specified color.
+## Parameters:
+_color_ int
+>    The color of the brush
+
+
+***
 # DeleteDC
 ```py
 def DeleteDC(HDC: hdc) -> bool:
@@ -46,6 +59,41 @@ Frees up memory allocated by the specified device context and closes its handle.
 ## Parameters:
 _HDC_ hdc
 >    Handle to a device context to deallocate and close.
+
+
+***
+# DeleteObject
+```py
+def DeleteObject(object: HGDIOBJ) -> bool:
+    ...
+```
+## Description:
+Deletes the object and frees its memory.
+## Parameters:
+_object_ HGDIOBJ
+>    The object to delete, can be a brush, a pen etc.
+
+
+***
+# Ellipse
+```py
+def Ellipse(left:: Left, top:: Top, right:: Right, bottom:: Bottom) -> bool:
+    ...
+```
+## Description:
+Draws an ellipse using the current brush on the specified device context.
+## Parameters:
+_left:_ Left
+>    Left offset of ellipse
+#
+_top:_ Top
+>    Top offset of ellipse
+#
+_right:_ Right
+>    Right offset of ellipse
+#
+_bottom:_ Bottom
+>    Bottom offset of ellipse
 
 
 ***
@@ -78,6 +126,38 @@ def GetLastError() -> int:
 ```
 ## Description:
 Retrieves the last error code caused by a WinAPY function.
+
+***
+# GetPixel
+```py
+def GetPixel(hdc: HDC, x: int, y: int) -> int:
+    ...
+```
+## Description:
+Gets the specified pixel's color on a device context.
+## Parameters:
+_hdc_ HDC
+>    The device context to retrieve the pixel of.
+#
+_x_ int
+>    The x coordinate of the pixel
+#
+_y_ int
+>    The y coordinate of the pixel
+
+
+***
+# GetStretchBltMode
+```py
+def GetStretchBltMode(hdc: HDC) -> int:
+    ...
+```
+## Description:
+Gets the current stretching mode of the specified device context.
+## Parameters:
+_hdc_ HDC
+>    The device context to retrieve the stretching mode of
+
 
 ***
 # GetSystemMetrics
@@ -118,3 +198,138 @@ _int_ h
 #
 _int_ rop
 >    The raster operation code
+
+
+***
+# RGB
+```py
+def RGB(r: int, g: int, b: int) -> int:
+    ...
+```
+## Description:
+Converts the specified RGB color to an integer passable to WinAPY functions.
+## Parameters:
+_r_ int
+>    The R Value
+#
+_g_ int
+>    The G value
+#
+_b_ int
+>    The B value
+
+
+***
+# Rectangle
+```py
+def Rectangle(left:: Left, top:: Top, right:: Right, bottom:: Bottom) -> bool:
+    ...
+```
+## Description:
+Draws a rectangle using the current brush on the specified device context.
+## Parameters:
+_left:_ Left
+>    Left offset of rectangle
+#
+_top:_ Top
+>    Top offset of rectangle
+#
+_right:_ Right
+>    Right offset of rectangle
+#
+_bottom:_ Bottom
+>    Bottom offset of rectangle
+
+
+***
+# SelectObject
+```py
+def SelectObject(object: int) -> int:
+    ...
+```
+## Description:
+Sets the specified device context's current object of that objects type the specified object.
+## Parameters:
+_object_ int
+>    Handle to the object to select
+
+
+***
+# SetPixel
+```py
+def SetPixel(hdc: HDC, x: int, y: int, color: int) -> int:
+    ...
+```
+## Description:
+Sets the specified pixel on a device context.
+## Parameters:
+_hdc_ HDC
+>    The device context to change the pixel of.
+#
+_x_ int
+>    The x coordinate of the pixel
+#
+_y_ int
+>    The y coordinate of the pixel
+#
+_color_ int
+>    The new color of the pixel
+
+
+***
+# SetStretchBltMode
+```py
+def SetStretchBltMode(hdc: HDC, int: iMode) -> int:
+    ...
+```
+## Description:
+Sets the bitmap stretching mode in the specified device context.
+## Parameters:
+_hdc_ HDC
+>    The device context to change the stretching mode of
+#
+_int_ iMode
+>    The new stretching mode
+
+
+***
+# StretchBlt
+```py
+def StretchBlt(hdcDest: HDC, xDest: int, yDest: int, wDest: int, hDest: int, hdcSrc: HDC, xSrc: int, ySrc: int, wSrc: int, hSrc: int, rop: int) -> bool:
+    ...
+```
+## Description:
+Copies a bitmap from a source rectangle into a destination rectangle, stretching or compressing the bitmap to fit the dimensions of the destination rectangle.
+## Parameters:
+_hdcDest_ HDC
+>    Handle to destinations device context
+#
+_xDest_ int
+>    Left offset of the destinations rectangle
+#
+_yDest_ int
+>    Top offset of the destinations rectangle
+#
+_wDest_ int
+>    Right offset of the destinations rectangle
+#
+_hDest_ int
+>    Bottom offset of the destinations rectangle
+#
+_hdcSrc_ HDC
+>    Handle to sources device context
+#
+_xSrc_ int
+>    Left offset of the sources rectangle
+#
+_ySrc_ int
+>    Top offset of the sources rectangle
+#
+_wSrc_ int
+>    Right offset of the sources rectangle
+#
+_hSrc_ int
+>    Bottom offset of the sources rectangle
+#
+_rop_ int
+>    The raster operation
