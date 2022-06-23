@@ -64,11 +64,20 @@ _hwnd_ int
 ***
 # GetDesktopWindow
 ```py
-def GetDesktopWindow() -> int:
+def GetDesktopWindow() -> HWND:
     ...
 ```
 ## Description:
 Retrieves a handle to the desktop window.
+
+***
+# GetLastError
+```py
+def GetLastError() -> int:
+    ...
+```
+## Description:
+Retrieves the last error code caused by a WinAPY function.
 
 ***
 # GetSystemMetrics
