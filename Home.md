@@ -1,141 +1,141 @@
 # WinAPY Documentation
 
-**(a better documentation will be released sometime)**
+**(better documentation will be released sometime)**
 
 ## Functions
-AngleArc
-Arc
-ArcTo
-Beep
-BeginPath
-BitBlt
-CancelDC
-Chord
-CreateCompatibleBitmap
-CreateCompatibleDC
-CreateEllipticRgn
-CreateEllipticRgnIndirect
-CreateHatchBrush
-CreatePen
-CreatePenIndirect
-CreatePolygonRgn
-CreateRectRgn
-CreateRectRgnIndirect
-CreateRoundRectRgn
-CreateSolidBrush
-DeleteDC
-DeleteObject
-DrawIcon
-DrawIconEx
-Ellipse
-EndPath
-EnumChildWindows
-EqualRgn
-ExitWindows
-ExitWindowsEx
-ExtCreatePen
-FillRect
-FillRgn
-FlattenPath
-FrameRgn
-GdiGetBatchLimit
-GdiSetBatchLimit
-GetArcDirection
-GetBValue
-GetBkColor
-GetBkMode
-GetClientRect
-GetCursorInfo
-GetCursorPos
-GetDC
-GetDCBrushColor
-GetDCOrgEx
-GetDCPenColor
-GetDesktopWindow
-GetDeviceCaps
-GetGValue
-GetLastError
-GetObjectType
-GetPixel
-GetRGBValues
-GetRValue
-GetStockObject
-GetStretchBltMode
-GetSystemMetrics
-GetTextAlign
-GetTextColor
-GetTopWindow
-GetWindowPlacement
-GetWindowRect
-GetWindowText
-GetWindowTextA
-GetWindowTextLength
-GetWindowTextLengthA
-GetWindowTextLengthW
-GetWindowTextW
-GetWorldTransform
-InitiateSystemShutdown
-InitiateSystemShutdownA
-InitiateSystemShutdownW
-InvalidateRect
-InvertRgn
-LineTo
-LoadCursor
-LoadCursorA
-LoadCursorFromFile
-LoadCursorFromFileA
-LoadCursorFromFileW
-LoadCursorW
-LoadIcon
-LoadIconA
-LoadIconW
-LoadImage
-LoadImageA
-LoadImageW
-MaskBlt
-MessageBeep
-MessageBox
-MessageBoxA
-MessageBoxW
-PaintRgn
-PatBlt
-PathToRegion
-Pie
-PlgBlt
-RGB
-Rectangle
-RedrawWindow
-ReleaseDC
-RestoreDC
-RoundRect
-SaveDC
-SelectClipPath
-SelectClipRgn
-SelectObject
-SelectPalette
-SetArcDirection
-SetBkColor
-SetBkMode
-SetCursorPos
-SetPixel
-SetPixelV
-SetPolyFillMode
-SetROP2
-SetStretchBltMode
-SetTextAlign
-SetTextCharacterExtra
-SetTextColor
-SetTextJustification
-ShowWindow
-Sleep
-StretchBlt
-SwitchToThisWindow
-TextOut
-TextOutA
-TextOutW
-UnrealizeObject
-UpdateColors
-WindowFromDC
-WindowFromPhysicalPoint
-WindowFromPoint
-rand
+* AngleArc
+* Arc
+* ArcTo
+* Beep
+* BeginPath
+* BitBlt
+* CancelDC
+* Chord
+* CreateCompatibleBitmap
+* CreateCompatibleDC
+* CreateEllipticRgn
+* CreateEllipticRgnIndirect
+* CreateHatchBrush
+* CreatePen
+* CreatePenIndirect
+* CreatePolygonRgn
+* CreateRectRgn
+* CreateRectRgnIndirect
+* CreateRoundRectRgn
+* CreateSolidBrush
+* DeleteDC
+* DeleteObject
+* DrawIcon
+* DrawIconEx
+* Ellipse
+* EndPath
+* EnumChildWindows
+* EqualRgn
+* ExitWindows
+* ExitWindowsEx
+* ExtCreatePen
+* FillRect
+* FillRgn
+* FlattenPath
+* FrameRgn
+* GdiGetBatchLimit
+* GdiSetBatchLimit
+* GetArcDirection
+* GetBValue
+* GetBkColor
+* GetBkMode
+* GetClientRect
+* GetCursorInfo
+* GetCursorPos
+* GetDC
+* GetDCBrushColor
+* GetDCOrgEx
+* GetDCPenColor
+* GetDesktopWindow
+* GetDeviceCaps
+* GetGValue
+* GetLastError
+* GetObjectType
+* GetPixel
+* GetRGBValues
+* GetRValue
+* GetStockObject
+* GetStretchBltMode
+* GetSystemMetrics
+* GetTextAlign
+* GetTextColor
+* GetTopWindow
+* GetWindowPlacement
+* GetWindowRect
+* GetWindowText
+* GetWindowTextA
+* GetWindowTextLength
+* GetWindowTextLengthA
+* GetWindowTextLengthW
+* GetWindowTextW
+* GetWorldTransform
+* InitiateSystemShutdown
+* InitiateSystemShutdownA
+* InitiateSystemShutdownW
+* InvalidateRect
+* InvertRgn
+* LineTo
+* LoadCursor
+* LoadCursorA
+* LoadCursorFromFile
+* LoadCursorFromFileA
+* LoadCursorFromFileW
+* LoadCursorW
+* LoadIcon
+* LoadIconA
+* LoadIconW
+* LoadImage
+* LoadImageA
+* LoadImageW
+* MaskBlt
+* MessageBeep
+* MessageBox
+* MessageBoxA
+* MessageBoxW
+* PaintRgn
+* PatBlt
+* PathToRegion
+* Pie
+* PlgBlt
+* RGB
+* Rectangle
+* RedrawWindow
+* ReleaseDC
+* RestoreDC
+* RoundRect
+* SaveDC
+* SelectClipPath
+* SelectClipRgn
+* SelectObject
+* SelectPalette
+* SetArcDirection
+* SetBkColor
+* SetBkMode
+* SetCursorPos
+* SetPixel
+* SetPixelV
+* SetPolyFillMode
+* SetROP2
+* SetStretchBltMode
+* SetTextAlign
+* SetTextCharacterExtra
+* SetTextColor
+* SetTextJustification
+* ShowWindow
+* Sleep
+* StretchBlt
+* SwitchToThisWindow
+* TextOut
+* TextOutA
+* TextOutW
+* UnrealizeObject
+* UpdateColors
+* WindowFromDC
+* WindowFromPhysicalPoint
+* WindowFromPoint
+* rand
