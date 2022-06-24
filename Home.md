@@ -436,7 +436,7 @@ _color_ int
 ***
 # SetStretchBltMode
 ```py
-def SetStretchBltMode(hdc: HDC, int: iMode) -> int:
+def SetStretchBltMode(hdc: HDC, iMode: int) -> int:
     ...
 ```
 ## Description:
@@ -445,7 +445,7 @@ Sets the bitmap stretching mode in the specified device context.
 _hdc_ HDC
 >    The device context to change the stretching mode of
 #
-_int_ iMode
+_iMode_ int
 >    The new stretching mode
 
 
