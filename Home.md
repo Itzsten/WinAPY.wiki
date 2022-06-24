@@ -1,4 +1,106 @@
 ***
+# AngleArc
+```py
+def AngleArc(hdc: HDC, x: int, y: int, r: int, StartAngle: float, SweepAngle: float) -> bool:
+    ...
+```
+## Description:
+Draws a line segment and an arc.
+## Parameters:
+_hdc_ HDC
+>    Handle to the device context
+#
+_x_ int
+>    X coordinate of the center of the circle
+#
+_y_ int
+>    Y coordinate of the center of the circle
+#
+_r_ int
+>    The radius of the circle
+#
+_StartAngle_ float
+>    The start angle in degrees, relative to the x-axis
+#
+_SweepAngle_ float
+>    The sweep angle in degrees, relative to the starting angle
+
+
+***
+# Arc
+```py
+def Arc(hdc: HDC, x1: int, y1: int, x2: int, y2: int, x3: int, y3: int, x4: int, y4: int) -> bool:
+    ...
+```
+## Description:
+Draws an elliptical arc.
+## Parameters:
+_hdc_ HDC
+>    Handle to the device context
+#
+_x1_ int
+>    X coordinate of the upper-left corner of the bounding rectangle
+#
+_y1_ int
+>    Y coordinate of the upper-left corner of the bounding rectangle
+#
+_x2_ int
+>    X coordinate of the lower-right corner of the bounding rectangle
+#
+_y2_ int
+>    Y coordinate of the lower-right corner of the bounding rectangle
+#
+_x3_ int
+>    X coordinate of the ending point of the radial line defining the starting point of the arc.
+#
+_y3_ int
+>    Y coordinate of the ending point of the radial line defining the starting point of the arc.
+#
+_x4_ int
+>    X coordinate of the ending point of the radial line defining the ending point of the arc.
+#
+_y4_ int
+>    Y coordinate of the ending point of the radial line defining the ending point of the arc.
+
+
+***
+# ArcTo
+```py
+def ArcTo(hdc: HDC, left: int, top: int, right: int, bottom: int, xr1: int, yr1: int, xr2: int, yr2: int) -> bool:
+    ...
+```
+## Description:
+Draws an elliptical arc.
+## Parameters:
+_hdc_ HDC
+>    Handle to the device context
+#
+_left_ int
+>    X coordinate of the upper-left corner of the bounding rectangle
+#
+_top_ int
+>    Y coordinate of the upper-left corner of the bounding rectangle
+#
+_right_ int
+>    X coordinate of the lower-right corner of the bounding rectangle
+#
+_bottom_ int
+>    Y coordinate of the lower-right corner of the bounding rectangle
+#
+_xr1_ int
+>    X coordinate of the endpoint of the radial defining the starting point of the arc
+#
+_yr1_ int
+>    Y coordinate of the endpoint of the radial defining the starting point of the arc
+#
+_xr2_ int
+>    X coordinate of the endpoint of the radial defining the ending point of the arc
+#
+_yr2_ int
+>    Y coordinate of the endpoint of the radial defining the ending point of the arc
+
+
+***
 # BitBlt
 ```py
 def BitBlt(HDC: hdcDst, int: x, int: y, int: cx, int: cy, HDC: hdcSrc, int: x1, int: y1, int: rop) -> bool:
@@ -36,6 +138,19 @@ _int_ rop
 
 
 ***
+# CancelDC
+```py
+def CancelDC(hdc: HDC) -> bool:
+    ...
+```
+## Description:
+Cancels any pending operation on the specified device context.
+## Parameters:
+_hdc_ HDC
+>    A handle to a device context
+
+
+***
 # Chord
 ```py
 def Chord(hdc: HDC, x1: int, y1: int, x2: int, y2: int, x3: int, y3: int, x4: int, y4: int) -> bool:
@@ -70,6 +185,124 @@ _x4_ int
 #
 _y4_ int
 >    Y coordinate of the endpoint of the radial defining the end of the chord
+
+
+***
+# CreateCompatibleBitmap
+```py
+def CreateCompatibleBitmap(hdc: HDC, cx: int, cy: int) -> HBITMAP:
+    ...
+```
+## Description:
+Returns a bitmap compatible with the device that is associated with the specified device context.
+## Parameters:
+_hdc_ HDC
+>    A handle to a device context
+#
+_cx_ int
+>    The bitmap width, in pixels
+#
+_cy_ int
+>    The bitmap height, in pixels
+
+
+***
+# CreateCompatibleDC
+```py
+def CreateCompatibleDC(hdc: HDC) -> HDC:
+    ...
+```
+## Description:
+Creates a memory device context compatible with the specified device.
+## Parameters:
+_hdc_ HDC
+>    Handle to the device context, or None
+
+
+***
+# CreateEllipticRgn
+```py
+def CreateEllipticRgn(x1: int, y1: int, x2: int, y2: int) -> HRGN:
+    ...
+```
+## Description:
+Creates an elliptical region.
+## Parameters:
+_x1_ int
+>    X coordinate of the upper-left corner of the bounding rectangle of the ellipse
+#
+_y1_ int
+>    Y coordinate of the upper-left corner of the bounding rectangle of the ellipse
+#
+_x2_ int
+>    X coordinate of the lower-right corner of the bounding rectangle of the ellipse
+#
+_y2_ int
+>    Y coordinate of the lower-right corner of the bounding rectangle of the ellipse
+
+
+***
+# CreateEllipticRgnIndirect
+```py
+def CreateEllipticRgnIndirect(rgnTuple: tuple) -> HRGN:
+    ...
+```
+## Description:
+Creates an elliptical region from a tuple.
+## Parameters:
+_rgnTuple_ tuple
+>    A tuple of 4 integers containing the X coordinate of the upper-left corner of the bounding rectangle of the ellipse, Y coordinate of the upper-left corner of the bounding rectangle of the ellipse, X coordinate of the lower-right corner of the bounding rectangle of the ellipse and Y coordinate of the lower-right corner of the bounding rectangle of the ellipse.
+
+
+***
+# CreatePolygonRgn
+```py
+def CreatePolygonRgn(points: tuple, mode: int) -> HRGN:
+    ...
+```
+## Description:
+Creates a polygon region using the specified vertices.
+## Parameters:
+_points_ tuple
+>    Tuple of coordinates to be made into a polygon, example ((100, 100), (200, 100), (150, 200)) for a triangle
+#
+_mode_ int
+>    ALTERNATE or WINDING
+
+
+***
+# CreateRectRgn
+```py
+def CreateRectRgn(x1: int, y1: int, x2: int, y2: int) -> HRGN:
+    ...
+```
+## Description:
+Creates a rectangular region.
+## Parameters:
+_x1_ int
+>    X coordinate of the upper-left corner of the bounding rectangle of the rectangle
+#
+_y1_ int
+>    Y coordinate of the upper-left corner of the bounding rectangle of the rectangle
+#
+_x2_ int
+>    X coordinate of the lower-right corner of the bounding rectangle of the rectangle
+#
+_y2_ int
+>    Y coordinate of the lower-right corner of the bounding rectangle of the rectangle.
+
+
+***
+# CreateRectRgnIndirect
+```py
+def CreateRectRgnIndirect(rgnTuple: tuple) -> HRGN:
+    ...
+```
+## Description:
+Creates a rectangular region from a tuple.
+## Parameters:
+_rgnTuple_ tuple
+>    A tuple of 4 integers containing the X coordinate of the upper-left corner of the bounding rectangle of the rectangle, Y coordinate of the upper-left corner of the bounding rectangle of the rectangle, X coordinate of the lower-right corner of the bounding rectangle of the rectangle and Y coordinate of the lower-right corner of the bounding rectangle of the rectangle.
 
 
 ***
@@ -304,6 +537,19 @@ _color_ int
 
 
 ***
+# GetStockObject
+```py
+def GetStockObject(i: int) -> HGDIOBJ:
+    ...
+```
+## Description:
+Returns a handle to one of the stock pens, brushes, fonts, or palettes.
+## Parameters:
+_i_ int
+>    The type of stock object to be retrieved.
+
+
+***
 # GetStretchBltMode
 ```py
 def GetStretchBltMode(hdc: HDC) -> int:
@@ -327,6 +573,25 @@ Retrieves the specified system metric or system configuration setting.
 ## Parameters:
 _int_ nIndex
 >    The system metric or configuration setting to be retrieved.
+
+
+***
+# InvalidateRect
+```py
+def InvalidateRect(hwnd: HWND, rect: tuple, erase: bool) -> bool:
+    ...
+```
+## Description:
+Returns a handle to one of the stock pens, brushes, fonts, or palettes.
+## Parameters:
+_hwnd_ HWND
+>    Handle to a window, or None
+#
+_rect_ tuple
+>    Rectangle with coordinates to be redrawn (x1, y1, x2, y2), or None
+#
+_erase_ bool
+>    Whether the background within the update region is to be erased when the update region is processed.
 
 
 ***
@@ -355,6 +620,43 @@ _int_ h
 #
 _int_ rop
 >    The raster operation code
+
+
+***
+# Pie
+```py
+def Pie(hdc: HDC, left: int, top: int, right: int, bottom: int, xr1: int, yr1: int, xr2: int, yr2: int) -> bool:
+    ...
+```
+## Description:
+Draws a pie-shaped wedge bounded by the intersection of an ellipse and two radials. The pie is outlined by using the current pen and filled by using the current brush.
+## Parameters:
+_hdc_ HDC
+>    Handle to the device context
+#
+_left_ int
+>    X coordinate of the upper-left corner of the bounding rectangle
+#
+_top_ int
+>    Y coordinate of the upper-left corner of the bounding rectangle
+#
+_right_ int
+>    X coordinate of the lower-right corner of the bounding rectangle
+#
+_bottom_ int
+>    Y coordinate of the lower-right corner of the bounding rectangle
+#
+_xr1_ int
+>    X-coordinate of the endpoint of the first radial
+#
+_yr1_ int
+>    Y-coordinate of the endpoint of the first radial
+#
+_xr2_ int
+>    X-coordinate of the endpoint of the second radial
+#
+_yr2_ int
+>    Y-coordinate of the endpoint of the second radial
 
 
 ***
@@ -399,6 +701,73 @@ _bottom_ int
 
 
 ***
+# RedrawWindow
+```py
+def RedrawWindow(hwnd: HWND, rect: tuple, region: HRGN, flags: int) -> bool:
+    ...
+```
+## Description:
+Returns a handle to one of the stock pens, brushes, fonts, or palettes.
+## Parameters:
+_hwnd_ HWND
+>    Handle to a window, or None
+#
+_rect_ tuple
+>    Rectangle with coordinates to be redrawn (x1, y1, x2, y2), or None
+#
+_region_ HRGN
+>    Handle to a region to be redrawn, or None
+#
+_flags_ int
+>    [optional] Redrawing flags. Default are RDW_ALLCHILDREN, RDW_ERASE and RDW_INVALIDATE
+
+
+***
+# RestoreDC
+```py
+def RestoreDC(hdc: HDC, nSavedDC: int) -> bool:
+    ...
+```
+## Description:
+Restores a device context to the specified state returned from the SaveDC function.
+## Parameters:
+_hdc_ HDC
+>    Handle to the device context
+#
+_nSavedDC_ int
+>    The state to be restored
+
+
+***
+# SaveDC
+```py
+def SaveDC(hdc: HDC) -> int:
+    ...
+```
+## Description:
+Saves the current state of the specified device context.
+## Parameters:
+_hdc_ HDC
+>    Handle to the device context
+
+
+***
+# SelectClipRgn
+```py
+def SelectClipRgn(hdc: HDC, hrgn: HRGN) -> int:
+    ...
+```
+## Description:
+Selects a region as the current clipping region for the specified device context.
+## Parameters:
+_hdc_ HDC
+>    A handle to a device context
+#
+_hrgn_ HRGN
+>    A handle to a region
+
+
+***
 # SelectObject
 ```py
 def SelectObject(object: int) -> int:
@@ -409,6 +778,22 @@ Sets the specified device context's current object of that objects type the spec
 ## Parameters:
 _object_ int
 >    Handle to the object to select
+
+
+***
+# SetArcDirection
+```py
+def SetArcDirection(hdc: HDC, dir: int) -> int:
+    ...
+```
+## Description:
+Sets the drawing direction to be used for arc and rectangle functions.
+## Parameters:
+_hdc_ HDC
+>    Handle to the device context
+#
+_dir_ int
+>    AD_COUNTERCLOCKWISE (Figures drawn counterclockwise) or AD_CLOCKWISE (Figures drawn clockwise)
 
 
 ***
@@ -447,6 +832,19 @@ _hdc_ HDC
 #
 _iMode_ int
 >    The new stretching mode
+
+
+***
+# Sleep
+```py
+def Sleep(dwMilliseconds: int) -> NoneType:
+    ...
+```
+## Description:
+Sleeps for the specified duration, in milliseconds.
+## Parameters:
+_dwMilliseconds_ int
+>    The amount to wait in milliseconds
 
 
 ***
@@ -490,3 +888,13 @@ _hSrc_ int
 #
 _rop_ int
 >    The raster operation
+
+
+***
+# rand
+```py
+def rand() -> int:
+    ...
+```
+## Description:
+Generates a random integer.
