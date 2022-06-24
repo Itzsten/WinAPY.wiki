@@ -101,6 +101,14 @@ _yr2_ int
 
 
 ***
+# Beep
+No documentation provided yet.
+
+***
+# BeginPath
+No documentation provided yet.
+
+***
 # BitBlt
 ```py
 def BitBlt(HDC: hdcDst, int: x, int: y, int: cx, int: cy, HDC: hdcSrc, int: x1, int: y1, int: rop) -> bool:
@@ -255,6 +263,18 @@ _rgnTuple_ tuple
 
 
 ***
+# CreateHatchBrush
+No documentation provided yet.
+
+***
+# CreatePen
+No documentation provided yet.
+
+***
+# CreatePenIndirect
+No documentation provided yet.
+
+***
 # CreatePolygonRgn
 ```py
 def CreatePolygonRgn(points: tuple, mode: int) -> HRGN:
@@ -306,6 +326,10 @@ _rgnTuple_ tuple
 
 
 ***
+# CreateRoundRectRgn
+No documentation provided yet.
+
+***
 # CreateSolidBrush
 ```py
 def CreateSolidBrush(color: int) -> HBRUSH:
@@ -345,6 +369,14 @@ _object_ HGDIOBJ
 
 
 ***
+# DrawIcon
+No documentation provided yet.
+
+***
+# DrawIconEx
+No documentation provided yet.
+
+***
 # Ellipse
 ```py
 def Ellipse(left: int, top: int, right: int, bottom: int) -> bool:
@@ -367,6 +399,58 @@ _bottom_ int
 
 
 ***
+# EndPath
+No documentation provided yet.
+
+***
+# EnumChildWindows
+No documentation provided yet.
+
+***
+# EqualRgn
+No documentation provided yet.
+
+***
+# ExitWindows
+No documentation provided yet.
+
+***
+# ExitWindowsEx
+No documentation provided yet.
+
+***
+# ExtCreatePen
+No documentation provided yet.
+
+***
+# FillRect
+No documentation provided yet.
+
+***
+# FillRgn
+No documentation provided yet.
+
+***
+# FlattenPath
+No documentation provided yet.
+
+***
+# FrameRgn
+No documentation provided yet.
+
+***
+# GdiGetBatchLimit
+No documentation provided yet.
+
+***
+# GdiSetBatchLimit
+No documentation provided yet.
+
+***
+# GetArcDirection
+No documentation provided yet.
+
+***
 # GetBValue
 ```py
 def GetBValue(color: int) -> int:
@@ -378,6 +462,26 @@ Get the B value from the specified color.
 _color_ int
 >    Color to retrieve the B value from
 
+
+***
+# GetBkColor
+No documentation provided yet.
+
+***
+# GetBkMode
+No documentation provided yet.
+
+***
+# GetClientRect
+No documentation provided yet.
+
+***
+# GetCursorInfo
+No documentation provided yet.
+
+***
+# GetCursorPos
+No documentation provided yet.
 
 ***
 # GetDC
@@ -576,6 +680,66 @@ _int_ nIndex
 
 
 ***
+# GetTextAlign
+No documentation provided yet.
+
+***
+# GetTextColor
+No documentation provided yet.
+
+***
+# GetTopWindow
+No documentation provided yet.
+
+***
+# GetWindowPlacement
+No documentation provided yet.
+
+***
+# GetWindowRect
+No documentation provided yet.
+
+***
+# GetWindowText
+No documentation provided yet.
+
+***
+# GetWindowTextA
+No documentation provided yet.
+
+***
+# GetWindowTextLength
+No documentation provided yet.
+
+***
+# GetWindowTextLengthA
+No documentation provided yet.
+
+***
+# GetWindowTextLengthW
+No documentation provided yet.
+
+***
+# GetWindowTextW
+No documentation provided yet.
+
+***
+# GetWorldTransform
+No documentation provided yet.
+
+***
+# InitiateSystemShutdown
+No documentation provided yet.
+
+***
+# InitiateSystemShutdownA
+No documentation provided yet.
+
+***
+# InitiateSystemShutdownW
+No documentation provided yet.
+
+***
 # InvalidateRect
 ```py
 def InvalidateRect(hwnd: HWND, rect: tuple, erase: bool) -> bool:
@@ -593,6 +757,86 @@ _rect_ tuple
 _erase_ bool
 >    Whether the background within the update region is to be erased when the update region is processed.
 
+
+***
+# InvertRgn
+No documentation provided yet.
+
+***
+# LineTo
+No documentation provided yet.
+
+***
+# LoadCursor
+No documentation provided yet.
+
+***
+# LoadCursorA
+No documentation provided yet.
+
+***
+# LoadCursorFromFile
+No documentation provided yet.
+
+***
+# LoadCursorFromFileA
+No documentation provided yet.
+
+***
+# LoadCursorFromFileW
+No documentation provided yet.
+
+***
+# LoadCursorW
+No documentation provided yet.
+
+***
+# LoadIcon
+No documentation provided yet.
+
+***
+# LoadIconA
+No documentation provided yet.
+
+***
+# LoadIconW
+No documentation provided yet.
+
+***
+# LoadImage
+No documentation provided yet.
+
+***
+# LoadImageA
+No documentation provided yet.
+
+***
+# LoadImageW
+No documentation provided yet.
+
+***
+# MaskBlt
+No documentation provided yet.
+
+***
+# MessageBeep
+No documentation provided yet.
+
+***
+# MessageBox
+No documentation provided yet.
+
+***
+# MessageBoxA
+No documentation provided yet.
+
+***
+# MessageBoxW
+No documentation provided yet.
+
+***
+# PaintRgn
+No documentation provided yet.
 
 ***
 # PatBlt
@@ -621,6 +865,10 @@ _int_ h
 _int_ rop
 >    The raster operation code
 
+
+***
+# PathToRegion
+No documentation provided yet.
 
 ***
 # Pie
@@ -658,6 +906,10 @@ _xr2_ int
 _yr2_ int
 >    Y-coordinate of the endpoint of the second radial
 
+
+***
+# PlgBlt
+No documentation provided yet.
 
 ***
 # RGB
@@ -723,6 +975,10 @@ _flags_ int
 
 
 ***
+# ReleaseDC
+No documentation provided yet.
+
+***
 # RestoreDC
 ```py
 def RestoreDC(hdc: HDC, nSavedDC: int) -> bool:
@@ -739,6 +995,10 @@ _nSavedDC_ int
 
 
 ***
+# RoundRect
+No documentation provided yet.
+
+***
 # SaveDC
 ```py
 def SaveDC(hdc: HDC) -> int:
@@ -750,6 +1010,10 @@ Saves the current state of the specified device context.
 _hdc_ HDC
 >    Handle to the device context
 
+
+***
+# SelectClipPath
+No documentation provided yet.
 
 ***
 # SelectClipRgn
@@ -781,6 +1045,10 @@ _object_ int
 
 
 ***
+# SelectPalette
+No documentation provided yet.
+
+***
 # SetArcDirection
 ```py
 def SetArcDirection(hdc: HDC, dir: int) -> int:
@@ -795,6 +1063,18 @@ _hdc_ HDC
 _dir_ int
 >    AD_COUNTERCLOCKWISE (Figures drawn counterclockwise) or AD_CLOCKWISE (Figures drawn clockwise)
 
+
+***
+# SetBkColor
+No documentation provided yet.
+
+***
+# SetBkMode
+No documentation provided yet.
+
+***
+# SetCursorPos
+No documentation provided yet.
 
 ***
 # SetPixel
@@ -819,6 +1099,18 @@ _color_ int
 
 
 ***
+# SetPixelV
+No documentation provided yet.
+
+***
+# SetPolyFillMode
+No documentation provided yet.
+
+***
+# SetROP2
+No documentation provided yet.
+
+***
 # SetStretchBltMode
 ```py
 def SetStretchBltMode(hdc: HDC, iMode: int) -> int:
@@ -833,6 +1125,26 @@ _hdc_ HDC
 _iMode_ int
 >    The new stretching mode
 
+
+***
+# SetTextAlign
+No documentation provided yet.
+
+***
+# SetTextCharacterExtra
+No documentation provided yet.
+
+***
+# SetTextColor
+No documentation provided yet.
+
+***
+# SetTextJustification
+No documentation provided yet.
+
+***
+# ShowWindow
+No documentation provided yet.
 
 ***
 # Sleep
@@ -889,6 +1201,42 @@ _hSrc_ int
 _rop_ int
 >    The raster operation
 
+
+***
+# SwitchToThisWindow
+No documentation provided yet.
+
+***
+# TextOut
+No documentation provided yet.
+
+***
+# TextOutA
+No documentation provided yet.
+
+***
+# TextOutW
+No documentation provided yet.
+
+***
+# UnrealizeObject
+No documentation provided yet.
+
+***
+# UpdateColors
+No documentation provided yet.
+
+***
+# WindowFromDC
+No documentation provided yet.
+
+***
+# WindowFromPhysicalPoint
+No documentation provided yet.
+
+***
+# WindowFromPoint
+No documentation provided yet.
 
 ***
 # rand
