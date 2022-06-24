@@ -114,22 +114,22 @@ _object_ HGDIOBJ
 ***
 # Ellipse
 ```py
-def Ellipse(left:: Left, top:: Top, right:: Right, bottom:: Bottom) -> bool:
+def Ellipse(left: int, top: int, right: int, bottom: int) -> bool:
     ...
 ```
 ## Description:
 Draws an ellipse using the current brush on the specified device context.
 ## Parameters:
-_left:_ Left
+_left_ int
 >    Left offset of ellipse
 #
-_top:_ Top
+_top_ int
 >    Top offset of ellipse
 #
-_right:_ Right
+_right_ int
 >    Right offset of ellipse
 #
-_bottom:_ Bottom
+_bottom_ int
 >    Bottom offset of ellipse
 
 
@@ -379,22 +379,22 @@ _b_ int
 ***
 # Rectangle
 ```py
-def Rectangle(left:: Left, top:: Top, right:: Right, bottom:: Bottom) -> bool:
+def Rectangle(left: int, top: int, right: int, bottom: int) -> bool:
     ...
 ```
 ## Description:
 Draws a rectangle using the current brush on the specified device context.
 ## Parameters:
-_left:_ Left
+_left_ int
 >    Left offset of rectangle
 #
-_top:_ Top
+_top_ int
 >    Top offset of rectangle
 #
-_right:_ Right
+_right_ int
 >    Right offset of rectangle
 #
-_bottom:_ Bottom
+_bottom_ int
 >    Bottom offset of rectangle
 
 
