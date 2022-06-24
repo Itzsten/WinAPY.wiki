@@ -36,6 +36,43 @@ _int_ rop
 
 
 ***
+# Chord
+```py
+def Chord(hdc: HDC, x1: int, y1: int, x2: int, y2: int, x3: int, y3: int, x4: int, y4: int) -> bool:
+    ...
+```
+## Description:
+Draws a chord outlined by using the current pen and filled by using the current brush.
+## Parameters:
+_hdc_ HDC
+>    Handle to the device context
+#
+_x1_ int
+>    X coordinate of the upper-left corner of the bounding rectangle
+#
+_y1_ int
+>    Y coordinate of the upper-left corner of the bounding rectangle
+#
+_x2_ int
+>    X coordinate of the lower-right corner of the bounding rectangle
+#
+_y2_ int
+>    Y coordinate of the lower-right corner of the bounding rectangle
+#
+_x3_ int
+>    X coordinate of the endpoint of the radial defining the beginning of the chord
+#
+_y3_ int
+>    Y coordinate of the endpoint of the radial defining the beginning of the chord
+#
+_x4_ int
+>    X coordinate of the endpoint of the radial defining the end of the chord
+#
+_y4_ int
+>    Y coordinate of the endpoint of the radial defining the end of the chord
+
+
+***
 # CreateSolidBrush
 ```py
 def CreateSolidBrush(color: int) -> HBRUSH:
@@ -97,6 +134,19 @@ _bottom:_ Bottom
 
 
 ***
+# GetBValue
+```py
+def GetBValue(color: int) -> int:
+    ...
+```
+## Description:
+Get the B value from the specified color.
+## Parameters:
+_color_ int
+>    Color to retrieve the B value from
+
+
+***
 # GetDC
 ```py
 def GetDC(hwnd: int) -> HDC:
@@ -110,6 +160,45 @@ _hwnd_ int
 
 
 ***
+# GetDCBrushColor
+```py
+def GetDCBrushColor(hdc: HDC) -> int:
+    ...
+```
+## Description:
+Returns the current brush color for the specified device context.
+## Parameters:
+_hdc_ HDC
+>    Handle to the device context
+
+
+***
+# GetDCOrgEx
+```py
+def GetDCOrgEx(hdc: HDC) -> (int, int):
+    ...
+```
+## Description:
+Returns the final translation origin for a specified device context as a point.
+## Parameters:
+_hdc_ HDC
+>    Handle to the device context
+
+
+***
+# GetDCPenColor
+```py
+def GetDCPenColor(hdc: HDC) -> int:
+    ...
+```
+## Description:
+Returns the current pen color for the specified device context.
+## Parameters:
+_hdc_ HDC
+>    Handle to the device context
+
+
+***
 # GetDesktopWindow
 ```py
 def GetDesktopWindow() -> HWND:
@@ -119,6 +208,35 @@ def GetDesktopWindow() -> HWND:
 Retrieves a handle to the desktop window.
 
 ***
+# GetDeviceCaps
+```py
+def GetDeviceCaps(hdc: HDC, index: int) -> int:
+    ...
+```
+## Description:
+Returns device-specific information for the specified device context.
+## Parameters:
+_hdc_ HDC
+>    Handle to the device context
+#
+_index_ int
+>    The item to be returned
+
+
+***
+# GetGValue
+```py
+def GetGValue(color: int) -> int:
+    ...
+```
+## Description:
+Get the G value from the specified color.
+## Parameters:
+_color_ int
+>    Color to retrieve the G value from
+
+
+***
 # GetLastError
 ```py
 def GetLastError() -> int:
@@ -126,6 +244,19 @@ def GetLastError() -> int:
 ```
 ## Description:
 Retrieves the last error code caused by a WinAPY function.
+
+***
+# GetObjectType
+```py
+def GetObjectType(h: int) -> int:
+    ...
+```
+## Description:
+Retrieves the type of the specified object.
+## Parameters:
+_h_ int
+>    Handle to the object
+
 
 ***
 # GetPixel
@@ -144,6 +275,32 @@ _x_ int
 #
 _y_ int
 >    The y coordinate of the pixel
+
+
+***
+# GetRGBValues
+```py
+def GetRGBValues(color: int) -> tuple:
+    ...
+```
+## Description:
+Returns the RGB values of a color, as a tuple of three integers.
+## Parameters:
+_color_ int
+>    Color to retrieve the RGB values from
+
+
+***
+# GetRValue
+```py
+def GetRValue(color: int) -> int:
+    ...
+```
+## Description:
+Get the R value from the specified color.
+## Parameters:
+_color_ int
+>    Color to retrieve the R value from
 
 
 ***
