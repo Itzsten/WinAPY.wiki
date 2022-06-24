@@ -327,7 +327,31 @@ _rgnTuple_ tuple
 
 ***
 # CreateRoundRectRgn
-No documentation provided yet.
+```py
+def CreateRoundRectRgn(x1: int, y1: int, x2: int, y2: int, w: int, h: int) -> HRGN:
+    ...
+```
+## Description:
+Creates a rounded rectangular region.
+## Parameters:
+_x1_ int
+>    X coordinate of the upper-left rectangle.
+#
+_y1_ int
+>    Y coordinate of the upper-left rectangle.
+#
+_x2_ int
+>    X coordinate of the down-right rectangle.
+#
+_y2_ int
+>    Y coordinate of the down-right rectangle.
+#
+_w_ int
+>    Horizontal strength of the roundness.
+#
+_h_ int
+>    Vertical strength of the roundness.
+
 
 ***
 # CreateSolidBrush
@@ -408,7 +432,19 @@ No documentation provided yet.
 
 ***
 # EqualRgn
-No documentation provided yet.
+```py
+def EqualRgn(rgn1: HRGN, rgn2: HRGN) -> bool:
+    ...
+```
+## Description:
+Checks whether to regions are equal to each other.
+## Parameters:
+_rgn1_ HRGN
+>    The first region to be compared
+#
+_rgn2_ HRGN
+>    The second region to be compared
+
 
 ***
 # ExitWindows
@@ -440,15 +476,38 @@ No documentation provided yet.
 
 ***
 # GdiGetBatchLimit
-No documentation provided yet.
+```py
+def GdiGetBatchLimit() -> int:
+    ...
+```
+## Description:
+Returns the maximum number of function calls that can be accumulated in the calling thread's current batch.
 
 ***
 # GdiSetBatchLimit
-No documentation provided yet.
+```py
+def GdiSetBatchLimit(val: int) -> int:
+    ...
+```
+## Description:
+Sets the maximum number of function calls that can be accumulated in the calling thread's current batch.
+## Parameters:
+_val_ int
+>    The number of maxiumum number of function calls that can be accumulated in the calling thread's current batch
+
 
 ***
 # GetArcDirection
-No documentation provided yet.
+```py
+def GetArcDirection(hdc: HDC) -> int:
+    ...
+```
+## Description:
+Returns the current arc direction for the specified device context.
+## Parameters:
+_hdc_ HDC
+>    Handle to a device context
+
 
 ***
 # GetBValue
@@ -725,7 +784,16 @@ No documentation provided yet.
 
 ***
 # GetWorldTransform
-No documentation provided yet.
+```py
+def GetWorldTransform(hdc: HDC) -> (float, float, float, float, float, float):
+    ...
+```
+## Description:
+Returns the current world-space to page-space transformation.
+## Parameters:
+_hdc_ HDC
+>    Handle to a device context
+
 
 ***
 # InitiateSystemShutdown
@@ -1208,23 +1276,95 @@ No documentation provided yet.
 
 ***
 # TextOut
-No documentation provided yet.
+```py
+def TextOut(hdc: HDC, x: int, y: int, string: str) -> bool:
+    ...
+```
+## Description:
+Writes a string at the specified location, using the currently selected font, background color, and text color.
+## Parameters:
+_hdc_ HDC
+>    Handle to a device context
+#
+_x_ int
+>    The x-position where the text should be drawn at
+#
+_y_ int
+>    The y-position where the text should be drawn at
+#
+_string_ str
+>    The text that should be drawn, in UTF-16
+
 
 ***
 # TextOutA
-No documentation provided yet.
+```py
+def TextOutA(hdc: HDC, x: int, y: int, string: str) -> bool:
+    ...
+```
+## Description:
+Writes a string at the specified location, using the currently selected font, background color, and text color.
+## Parameters:
+_hdc_ HDC
+>    Handle to a device context
+#
+_x_ int
+>    The x-position where the text should be drawn at
+#
+_y_ int
+>    The y-position where the text should be drawn at
+#
+_string_ str
+>    The text that should be drawn, in ASCII
+
 
 ***
 # TextOutW
-No documentation provided yet.
+```py
+def TextOutW(hdc: HDC, x: int, y: int, string: str) -> bool:
+    ...
+```
+## Description:
+Writes a string at the specified location, using the currently selected font, background color, and text color.
+## Parameters:
+_hdc_ HDC
+>    Handle to a device context
+#
+_x_ int
+>    The x-position where the text should be drawn at
+#
+_y_ int
+>    The y-position where the text should be drawn at
+#
+_string_ str
+>    The text that should be drawn, in UTF-16
+
 
 ***
 # UnrealizeObject
-No documentation provided yet.
+```py
+def UnrealizeObject(h: HGDIOBJ) -> bool:
+    ...
+```
+## Description:
+Resets the origin of a brush or resets a palette.
+## Parameters:
+_h_ HGDIOBJ
+>    Handle to an object to be reset
+
 
 ***
 # UpdateColors
-No documentation provided yet.
+```py
+def UpdateColors(hdc: HDC) -> bool:
+    ...
+```
+## Description:
+Updates the client area of the specified device context by remapping the current colors in the client area to the currently realized logical palette.
+## Parameters:
+_hdc_ HDC
+>    Handle to a device context
+
 
 ***
 # WindowFromDC
