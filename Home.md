@@ -296,7 +296,16 @@ _color_ int
 
 ***
 # CreatePenIndirect
-No documentation provided yet.
+```py
+def CreatePenIndirect(penProperties: tuple) -> HPEN:
+    ...
+```
+## Description:
+Creates a logical pen that has the specified style, width, and color from a tuple.
+## Parameters:
+_penProperties_ tuple
+>    The touple should contain the pen style, the width of the pen as a tuple of two integers, and the color of the pen.
+
 
 ***
 # CreatePolygonRgn
@@ -470,7 +479,7 @@ def EqualRgn(rgn1: HRGN, rgn2: HRGN) -> bool:
     ...
 ```
 ## Description:
-Checks whether to regions are equal to each other.
+Checks whether two regions are equal to each other.
 ## Parameters:
 _rgn1_ HRGN
 >    The first region to be compared
@@ -489,7 +498,25 @@ No documentation provided yet.
 
 ***
 # ExtCreatePen
-No documentation provided yet.
+```py
+def ExtCreatePen(style: int, cWidth: int, logBrush: tuple, pstyle: tuple) -> HPEN:
+    ...
+```
+## Description:
+Creates a logical cosmetic or geometric pen that has the specified style, width, and brush attributes.
+## Parameters:
+_style_ int
+>    The type can be ``PS_GEOMETRIC or PS_COSMETIC``, combine it with the OR operator with the style that can be any of the following values; ``PS_ALTERNATE, PS_SOLID, PS_DASH, PS_DOT, PS_DASHDOT, PS_DASHDOTDOT, PS_NULL, PS_USERSTYLE, PS_INSIDEFRAME``, combine it with the OR operator if the pen type is geometric with any of the following values (end cap); ``PS_ENDCAP_ROUND, PS_ENDCAP_SQUARE, PS_ENDCAP_FLAT``, if it is geometrical you should also combine it with the OR operator with any of the following values (join); ``PS_JOIN_BEVEL, PS_JOIN_MITER, PS_JOIN_ROUND``.
+#
+_cWidth_ int
+>    The width of the pen. If the pen type is ``PS_COSMETIC`` it should be set to 1.
+#
+_logBrush_ tuple
+>    Tuple containing 3 elements
+#
+_pstyle_ tuple
+>    Tuple of maximum 16 ints that specifies an user-defined style, or None.
+
 
 ***
 # FillRect
