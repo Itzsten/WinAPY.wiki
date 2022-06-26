@@ -102,7 +102,19 @@ _yr2_ int
 
 ***
 # Beep
-No documentation provided yet.
+```py
+def Beep(freq: int, duration: int) -> bool:
+    ...
+```
+## Description:
+Generates simple tones on the speaker. The function is synchronous; it performs an alertable wait and does not return control to its caller until the sound finishes.
+## Parameters:
+_freq_ int
+>    The frequency of the sound, in hertz. This parameter must be in the range 37 through 32,767
+#
+_duration_ int
+>    The duration of the sound, in milliseconds.
+
 
 ***
 # BeginPath
@@ -439,11 +451,62 @@ _object_ HGDIOBJ
 
 ***
 # DrawIcon
-No documentation provided yet.
+```py
+def DrawIcon(hdc: HDC, x: int, y: int, icon: HICON) -> bool:
+    ...
+```
+## Description:
+Draws an icon or cursor into the specified device context.
+## Parameters:
+_hdc_ HDC
+>    Handle to a device context
+#
+_x_ int
+>    The X-position to draw the icon at
+#
+_y_ int
+>    The Y-position to draw the icon at
+#
+_icon_ HICON
+>    The icon to be drawn
+
 
 ***
 # DrawIconEx
-No documentation provided yet.
+```py
+def DrawIconEx(hdc: HDC, x: int, y: int, icon: HICON, width: int, height: int, frame: int, brush: HBRUSH, diFlags: int) -> bool:
+    ...
+```
+## Description:
+Draws an icon or cursor into the specified device context performing the specified raster operations, and stretching or compressing the icon or cursor as specified.
+## Parameters:
+_hdc_ HDC
+>    Handle to a device context
+#
+_x_ int
+>    The X-position to draw the icon at
+#
+_y_ int
+>    The Y-position to draw the icon at
+#
+_icon_ HICON
+>    The icon to be drawn
+#
+_width_ int
+>    The logical width of the icon or cursor.
+#
+_height_ int
+>    The logical height of the icon or cursor.
+#
+_frame_ int
+>    The index of the frame to draw, if hIcon identifies an animated cursor. This parameter is ignored if the icon argument does not identify an animated cursor.
+#
+_brush_ HBRUSH
+>    A handle to a brush that the system uses for flicker-free drawing, or None.
+#
+_diFlags_ int
+>    Additional flags
+
 
 ***
 # Ellipse
@@ -517,11 +580,28 @@ _rgn2_ HRGN
 
 ***
 # ExitWindows
-No documentation provided yet.
+```py
+def ExitWindows() -> bool:
+    ...
+```
+## Description:
+Calls the ExitWindowsEx function to log off the interactive user.
 
 ***
 # ExitWindowsEx
-No documentation provided yet.
+```py
+def ExitWindowsEx(flags: int, reason: int) -> bool:
+    ...
+```
+## Description:
+Logs off the interactive user, shuts down the system, or shuts down and restarts the system. It sends the WM_QUERYENDSESSION message to all applications to determine if they can be terminated.
+## Parameters:
+_flags_ int
+>    The shutdown type.
+#
+_reason_ int
+>    The reason for initiating the shutdown.
+
 
 ***
 # ExtCreatePen
@@ -710,11 +790,21 @@ _hdc_ HDC
 
 ***
 # GetCursorInfo
-No documentation provided yet.
+```py
+def GetCursorInfo() -> (int, HCURSOR, (int, int)):
+    ...
+```
+## Description:
+Returns information about the global cursor.
 
 ***
 # GetCursorPos
-No documentation provided yet.
+```py
+def GetCursorPos() -> bool:
+    ...
+```
+## Description:
+Returns the position of the mouse cursor, in a tuple of screen coordinates (x, y).
 
 ***
 # GetDC
@@ -940,7 +1030,16 @@ _hdc_ HDC
 
 ***
 # GetTopWindow
-No documentation provided yet.
+```py
+def GetTopWindow(hWnd: HWND) -> HWND:
+    ...
+```
+## Description:
+Examines the Z order of the child windows associated with the specified parent window and retrieves a handle to the child window at the top of the Z order.
+## Parameters:
+_hWnd_ HWND
+>    A handle to the parent window whose child windows are to be examined, or None.
+
 
 ***
 # GetWindowPlacement
@@ -1061,15 +1160,78 @@ _hdc_ HDC
 
 ***
 # InitiateSystemShutdown
-No documentation provided yet.
+```py
+def InitiateSystemShutdown(machine: str, message: str, displayTime: int, bForceAppsClosed: bool, bRebootAfterShutdown: bool) -> bool:
+    ...
+```
+## Description:
+Initiates a shutdown and optional restart of the specified computer.
+## Parameters:
+_machine_ str
+>    The network name of the computer to be shut down, or None to shut down the current machine.
+#
+_message_ str
+>    The message to display before shutdown, or None.
+#
+_displayTime_ int
+>    The length of time that the shutdown dialog box should be displayed, in seconds.
+#
+_bForceAppsClosed_ bool
+>    Whether applications should be force closed or not.
+#
+_bRebootAfterShutdown_ bool
+>    Whether the machine should restart or not.
+
 
 ***
 # InitiateSystemShutdownA
-No documentation provided yet.
+```py
+def InitiateSystemShutdownA(machine: str, message: str, displayTime: int, bForceAppsClosed: bool, bRebootAfterShutdown: bool) -> bool:
+    ...
+```
+## Description:
+Initiates a shutdown and optional restart of the specified computer.
+## Parameters:
+_machine_ str
+>    The network name of the computer to be shut down, or None to shut down the current machine.
+#
+_message_ str
+>    The message to display before shutdown, or None.
+#
+_displayTime_ int
+>    The length of time that the shutdown dialog box should be displayed, in seconds.
+#
+_bForceAppsClosed_ bool
+>    Whether applications should be force closed or not.
+#
+_bRebootAfterShutdown_ bool
+>    Whether the machine should restart or not.
+
 
 ***
 # InitiateSystemShutdownW
-No documentation provided yet.
+```py
+def InitiateSystemShutdownW(machine: str, message: str, displayTime: int, bForceAppsClosed: bool, bRebootAfterShutdown: bool) -> bool:
+    ...
+```
+## Description:
+Initiates a shutdown and optional restart of the specified computer.
+## Parameters:
+_machine_ str
+>    The network name of the computer to be shut down, or None to shut down the current machine.
+#
+_message_ str
+>    The message to display before shutdown, or None.
+#
+_displayTime_ int
+>    The length of time that the shutdown dialog box should be displayed, in seconds.
+#
+_bForceAppsClosed_ bool
+>    Whether applications should be force closed or not.
+#
+_bRebootAfterShutdown_ bool
+>    Whether the machine should restart or not.
+
 
 ***
 # InvalidateRect
@@ -1115,51 +1277,222 @@ _y_ int
 
 ***
 # LoadCursor
-No documentation provided yet.
+```py
+def LoadCursor(hInstance: HINSTANCE, cursor: int) -> HCURSOR:
+    ...
+```
+## Description:
+Loads the specified cursor resource from the executable (.EXE) file associated with an application instance.
+## Parameters:
+_hInstance_ HINSTANCE
+>    A handle to an instance of the module whose executable file contains the cursor to be loaded, or None.
+#
+_cursor_ int
+>    The name of the cursor resource to be loaded.
+
 
 ***
 # LoadCursorA
-No documentation provided yet.
+```py
+def LoadCursorA(hInstance: HINSTANCE, cursor: int) -> HCURSOR:
+    ...
+```
+## Description:
+Loads the specified cursor resource from the executable (.EXE) file associated with an application instance.
+## Parameters:
+_hInstance_ HINSTANCE
+>    A handle to an instance of the module whose executable file contains the cursor to be loaded, or None.
+#
+_cursor_ int
+>    The name of the cursor resource to be loaded.
+
 
 ***
 # LoadCursorFromFile
-No documentation provided yet.
+```py
+def LoadCursorFromFile(fName: str) -> HCURSOR:
+    ...
+```
+## Description:
+Creates a cursor based on data contained in a file.
+## Parameters:
+_fName_ str
+>    The source of the file data to be used to create the cursor. The data in the file must be in either .CUR or .ANI format.
+
 
 ***
 # LoadCursorFromFileA
-No documentation provided yet.
+```py
+def LoadCursorFromFileA(fName: str) -> HCURSOR:
+    ...
+```
+## Description:
+Creates a cursor based on data contained in a file.
+## Parameters:
+_fName_ str
+>    The source of the file data to be used to create the cursor. The data in the file must be in either .CUR or .ANI format.
+
 
 ***
 # LoadCursorFromFileW
-No documentation provided yet.
+```py
+def LoadCursorFromFileW(fName: str) -> HCURSOR:
+    ...
+```
+## Description:
+Creates a cursor based on data contained in a file.
+## Parameters:
+_fName_ str
+>    The source of the file data to be used to create the cursor. The data in the file must be in either .CUR or .ANI format.
+
 
 ***
 # LoadCursorW
-No documentation provided yet.
+```py
+def LoadCursorW(hInstance: HINSTANCE, cursor: int) -> HCURSOR:
+    ...
+```
+## Description:
+Loads the specified cursor resource from the executable (.EXE) file associated with an application instance.
+## Parameters:
+_hInstance_ HINSTANCE
+>    A handle to an instance of the module whose executable file contains the cursor to be loaded, or None.
+#
+_cursor_ int
+>    The name of the cursor resource to be loaded.
+
 
 ***
 # LoadIcon
-No documentation provided yet.
+```py
+def LoadIcon(hInstance: int, IconName: int) -> HICON:
+    ...
+```
+## Description:
+Loads the specified icon resource from the executable (.exe) file associated with an application instance or a predefined icon.
+## Parameters:
+_hInstance_ int
+>    Handle to the instance whose executable file contains the icon to be loaded, or None.
+#
+_IconName_ int
+>    The icon to be loaded, parsed as an UTF-16 string from an integer
+
 
 ***
 # LoadIconA
-No documentation provided yet.
+```py
+def LoadIconA(hInstance: int, IconName: int) -> HICON:
+    ...
+```
+## Description:
+Loads the specified icon resource from the executable (.exe) file associated with an application instance or a predefined icon.
+## Parameters:
+_hInstance_ int
+>    Handle to the instance whose executable file contains the icon to be loaded, or None.
+#
+_IconName_ int
+>    The icon to be loaded, parsed as an ASCII string from an integer
+
 
 ***
 # LoadIconW
-No documentation provided yet.
+```py
+def LoadIconW(hInstance: int, IconName: int) -> HICON:
+    ...
+```
+## Description:
+Loads the specified icon resource from the executable (.exe) file associated with an application instance or a predefined icon.
+## Parameters:
+_hInstance_ int
+>    Handle to the instance whose executable file contains the icon to be loaded, or None.
+#
+_IconName_ int
+>    The icon to be loaded, parsed as an UTF-16 string from an integer
+
 
 ***
 # LoadImage
-No documentation provided yet.
+```py
+def LoadImage(hInstance: HINSTANCE, name: int/str, type: int, width: int, height: int, fLoad: int) -> HANDLE:
+    ...
+```
+## Description:
+Loads an icon, cursor, animated cursor, or bitmap.
+## Parameters:
+_hInstance_ HINSTANCE
+>    A handle to the module of either a DLL or executable (.exe) that contains the image to be loaded, or None.
+#
+_name_ int/str
+>    The image to be loaded.
+#
+_type_ int
+>    The type of image to be loaded.
+#
+_width_ int
+>    The width, in pixels, of the icon or cursor.
+#
+_height_ int
+>    The height, in pixels, of the icon or cursor.
+#
+_fLoad_ int
+>    Any of the following values; ``LR_CREATEDIBSECTION, LR_DEFAULTCOLOR, LR_DEFAULTSIZE, LR_LOADFROMFILE, LR_LOADMAP3DCOLORS, LR_LOADTRANSPARENT, LR_MONOCHROME, LR_SHARED or LR_VGACOLOR``
+
 
 ***
 # LoadImageA
-No documentation provided yet.
+```py
+def LoadImageA(hInstance: HINSTANCE, name: int/str, type: int, width: int, height: int, fLoad: int) -> HANDLE:
+    ...
+```
+## Description:
+Loads an icon, cursor, animated cursor, or bitmap.
+## Parameters:
+_hInstance_ HINSTANCE
+>    A handle to the module of either a DLL or executable (.exe) that contains the image to be loaded, or None.
+#
+_name_ int/str
+>    The image to be loaded.
+#
+_type_ int
+>    The type of image to be loaded.
+#
+_width_ int
+>    The width, in pixels, of the icon or cursor.
+#
+_height_ int
+>    The height, in pixels, of the icon or cursor.
+#
+_fLoad_ int
+>    Any of the following values; ``LR_CREATEDIBSECTION, LR_DEFAULTCOLOR, LR_DEFAULTSIZE, LR_LOADFROMFILE, LR_LOADMAP3DCOLORS, LR_LOADTRANSPARENT, LR_MONOCHROME, LR_SHARED or LR_VGACOLOR``
+
 
 ***
 # LoadImageW
-No documentation provided yet.
+```py
+def LoadImageW(hInstance: HINSTANCE, name: int/str, type: int, width: int, height: int, fLoad: int) -> HANDLE:
+    ...
+```
+## Description:
+Loads an icon, cursor, animated cursor, or bitmap.
+## Parameters:
+_hInstance_ HINSTANCE
+>    A handle to the module of either a DLL or executable (.exe) that contains the image to be loaded, or None.
+#
+_name_ int/str
+>    The image to be loaded.
+#
+_type_ int
+>    The type of image to be loaded.
+#
+_width_ int
+>    The width, in pixels, of the icon or cursor.
+#
+_height_ int
+>    The height, in pixels, of the icon or cursor.
+#
+_fLoad_ int
+>    Any of the following values; ``LR_CREATEDIBSECTION, LR_DEFAULTCOLOR, LR_DEFAULTSIZE, LR_LOADFROMFILE, LR_LOADMAP3DCOLORS, LR_LOADTRANSPARENT, LR_MONOCHROME, LR_SHARED or LR_VGACOLOR``
+
 
 ***
 # MaskBlt
@@ -1206,19 +1539,82 @@ _yMask_ int
 
 ***
 # MessageBeep
-No documentation provided yet.
+```py
+def MessageBeep(sound: int) -> int:
+    ...
+```
+## Description:
+Plays a waveform sound. The waveform sound for each sound type is identified by an entry in the registry.
+## Parameters:
+_sound_ int
+>    The sound to be played. The sounds are set by the user through the Sound control panel application, and then stored in the registry. Any of the Message Box icon values or 0xFFFFFFFF.
+
 
 ***
 # MessageBox
-No documentation provided yet.
+```py
+def MessageBox(hWnd: HWND, msg: str, title: str, type: int) -> int:
+    ...
+```
+## Description:
+Displays a modal dialog box that contains a system icon, a set of buttons, and a brief application-specific message, such as status or error information. The message box returns an integer value that indicates which button the user clicked.
+## Parameters:
+_hWnd_ HWND
+>    The parent window of the Message Box, or None.
+#
+_msg_ str
+>    The message to be displayed, as an UTF-16 string.
+#
+_title_ str
+>    The dialog box title, as an UTF-16 string.
+#
+_type_ int
+>    The contents and behavior of the dialog box.
+
 
 ***
 # MessageBoxA
-No documentation provided yet.
+```py
+def MessageBoxA(hWnd: HWND, msg: str, title: str, type: int) -> int:
+    ...
+```
+## Description:
+Displays a modal dialog box that contains a system icon, a set of buttons, and a brief application-specific message, such as status or error information. The message box returns an integer value that indicates which button the user clicked.
+## Parameters:
+_hWnd_ HWND
+>    The parent window of the Message Box, or None.
+#
+_msg_ str
+>    The message to be displayed, as an ASCII string.
+#
+_title_ str
+>    The dialog box title, as an ASCII string.
+#
+_type_ int
+>    The contents and behavior of the dialog box.
+
 
 ***
 # MessageBoxW
-No documentation provided yet.
+```py
+def MessageBoxW(hWnd: HWND, msg: str, title: str, type: int) -> int:
+    ...
+```
+## Description:
+Displays a modal dialog box that contains a system icon, a set of buttons, and a brief application-specific message, such as status or error information. The message box returns an integer value that indicates which button the user clicked.
+## Parameters:
+_hWnd_ HWND
+>    The parent window of the Message Box, or None.
+#
+_msg_ str
+>    The message to be displayed, as an UTF-16 string.
+#
+_title_ str
+>    The dialog box title, as an UTF-16 string.
+#
+_type_ int
+>    The contents and behavior of the dialog box.
+
 
 ***
 # PaintRgn
@@ -1419,7 +1815,19 @@ _flags_ int
 
 ***
 # ReleaseDC
-No documentation provided yet.
+```py
+def ReleaseDC(hwnd: HWND, hdc: HDC) -> bool:
+    ...
+```
+## Description:
+Releases a device context, making it available to other applications.
+## Parameters:
+_hwnd_ HWND
+>    Handle to a window to be released
+#
+_hdc_ HDC
+>    A handle to a device context to be released
+
 
 ***
 # RestoreDC
@@ -1595,7 +2003,19 @@ _mode_ int
 
 ***
 # SetCursorPos
-No documentation provided yet.
+```py
+def SetCursorPos(x: int, y: int) -> bool:
+    ...
+```
+## Description:
+Moves the cursor to the specified screen coordinates.
+## Parameters:
+_x_ int
+>    The new X-coordinate of the cursor
+#
+_y_ int
+>    The new Y-coordinate of the cursor
+
 
 ***
 # SetPixel
@@ -1758,7 +2178,19 @@ _count_ int
 
 ***
 # ShowWindow
-No documentation provided yet.
+```py
+def ShowWindow(hwnd: HWND, nCmdShow: int) -> bool:
+    ...
+```
+## Description:
+Sets the specified window's show state.
+## Parameters:
+_hwnd_ HWND
+>    Handle to a window
+#
+_nCmdShow_ int
+>    The new show state.
+
 
 ***
 # Sleep
