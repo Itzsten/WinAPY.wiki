@@ -525,9 +525,6 @@ _hdc_ HDC
 def EnumChildWindows(hwnd: HWND, callback: FunctionType, lParam: AnyType) -> NoneType:
     ...
 ```
-## Description:
-Enumerates the child windows that belong to the specified parent window by passing the handle to each child window, in turn, to the specified callback function. The callback function should look like this; ``def callback(hwnd, lparam)``.
-## Parameters:
 _hwnd_ HWND
 >    Handle to a window to enumerate, or None
 #
