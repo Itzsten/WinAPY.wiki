@@ -1160,78 +1160,17 @@ _hdc_ HDC
 
 ***
 # InitiateSystemShutdown
-```py
-def InitiateSystemShutdown(machine: str, message: str, displayTime: int, bForceAppsClosed: bool, bRebootAfterShutdown: bool) -> bool:
-    ...
-```
-## Description:
-Initiates a shutdown and optional restart of the specified computer.
-## Parameters:
-_machine_ str
->    The network name of the computer to be shut down, or None to shut down the current machine.
-#
-_message_ str
->    The message to display before shutdown, or None.
-#
-_displayTime_ int
->    The length of time that the shutdown dialog box should be displayed, in seconds.
-#
-_bForceAppsClosed_ bool
->    Whether applications should be force closed or not.
-#
-_bRebootAfterShutdown_ bool
->    Whether the machine should restart or not.
+No Documentation
 
 
 ***
 # InitiateSystemShutdownA
-```py
-def InitiateSystemShutdownA(machine: str, message: str, displayTime: int, bForceAppsClosed: bool, bRebootAfterShutdown: bool) -> bool:
-    ...
-```
-## Description:
-Initiates a shutdown and optional restart of the specified computer.
-## Parameters:
-_machine_ str
->    The network name of the computer to be shut down, or None to shut down the current machine.
-#
-_message_ str
->    The message to display before shutdown, or None.
-#
-_displayTime_ int
->    The length of time that the shutdown dialog box should be displayed, in seconds.
-#
-_bForceAppsClosed_ bool
->    Whether applications should be force closed or not.
-#
-_bRebootAfterShutdown_ bool
->    Whether the machine should restart or not.
+No Documentation
 
 
 ***
 # InitiateSystemShutdownW
-```py
-def InitiateSystemShutdownW(machine: str, message: str, displayTime: int, bForceAppsClosed: bool, bRebootAfterShutdown: bool) -> bool:
-    ...
-```
-## Description:
-Initiates a shutdown and optional restart of the specified computer.
-## Parameters:
-_machine_ str
->    The network name of the computer to be shut down, or None to shut down the current machine.
-#
-_message_ str
->    The message to display before shutdown, or None.
-#
-_displayTime_ int
->    The length of time that the shutdown dialog box should be displayed, in seconds.
-#
-_bForceAppsClosed_ bool
->    Whether applications should be force closed or not.
-#
-_bRebootAfterShutdown_ bool
->    Whether the machine should restart or not.
-
+No Documentation
 
 ***
 # InvalidateRect
