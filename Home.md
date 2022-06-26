@@ -944,35 +944,107 @@ No documentation provided yet.
 
 ***
 # GetWindowPlacement
-No documentation provided yet.
+```py
+def GetWindowPlacement(hwnd: HWND) -> (int, int, (int, int), (int, int), (int, int, int, int)):
+    ...
+```
+## Description:
+Returns the show state and the restored, minimized, and maximized positions of the specified window.
+## Parameters:
+_hwnd_ HWND
+>    Handle to a window
+
 
 ***
 # GetWindowRect
-No documentation provided yet.
+```py
+def GetWindowRect(hwnd: HWND) -> (int, int, int, int):
+    ...
+```
+## Description:
+Returns the dimensions of the bounding rectangle of the specified window.
+## Parameters:
+_hwnd_ HWND
+>    Handle to a window
+
 
 ***
 # GetWindowText
-No documentation provided yet.
+```py
+def GetWindowText(hwnd: HWND) -> str:
+    ...
+```
+## Description:
+Returns the specified windows' title bar text, as an UTF-16 string.
+## Parameters:
+_hwnd_ HWND
+>    Handle to a window
+
 
 ***
 # GetWindowTextA
-No documentation provided yet.
+```py
+def GetWindowTextA(hwnd: HWND) -> str:
+    ...
+```
+## Description:
+Returns the specified windows' title bar text, as an ASCII string.
+## Parameters:
+_hwnd_ HWND
+>    Handle to a window
+
 
 ***
 # GetWindowTextLength
-No documentation provided yet.
+```py
+def GetWindowTextLength(hwnd: HWND) -> int:
+    ...
+```
+## Description:
+Returns the length of the specified windows' title bar text, measured from an UTF-16 string.
+## Parameters:
+_hwnd_ HWND
+>    Handle to a window
+
 
 ***
 # GetWindowTextLengthA
-No documentation provided yet.
+```py
+def GetWindowTextLengthA(hwnd: HWND) -> int:
+    ...
+```
+## Description:
+Returns the length of the specified windows' title bar text, measured from an ASCII string.
+## Parameters:
+_hwnd_ HWND
+>    Handle to a window
+
 
 ***
 # GetWindowTextLengthW
-No documentation provided yet.
+```py
+def GetWindowTextLengthW(hwnd: HWND) -> int:
+    ...
+```
+## Description:
+Returns the length of the specified windows' title bar text, measured from an UTF-16 string.
+## Parameters:
+_hwnd_ HWND
+>    Handle to a window
+
 
 ***
 # GetWindowTextW
-No documentation provided yet.
+```py
+def GetWindowTextW(hwnd: HWND) -> str:
+    ...
+```
+## Description:
+Returns the specified windows' title bar text, as an UTF-16 string.
+## Parameters:
+_hwnd_ HWND
+>    Handle to a window
+
 
 ***
 # GetWorldTransform
@@ -1746,7 +1818,19 @@ _rop_ int
 
 ***
 # SwitchToThisWindow
-No documentation provided yet.
+```py
+def SwitchToThisWindow(hwnd: HWND, bAltTab: bool) -> NoneType:
+    ...
+```
+## Description:
+[This function is not made for general use. It can be unavailable in future versions of Windows.] Switches focus to the specified window and brings it to the foreground.
+## Parameters:
+_hwnd_ HWND
+>    Handle to a window
+#
+_bAltTab_ bool
+>    Specifies whether the window is being switched to using the Alt/Ctl+Tab key sequence or not.
+
 
 ***
 # TextOut
@@ -1855,11 +1939,29 @@ _hdc_ HDC
 
 ***
 # WindowFromPhysicalPoint
-No documentation provided yet.
+```py
+def WindowFromPhysicalPoint(point: tuple) -> HWND:
+    ...
+```
+## Description:
+Returns a handle to the window that contains the specified physical point.
+## Parameters:
+_point_ tuple
+>    The point to be checked, as a tuple of two integers (x, y).
+
 
 ***
 # WindowFromPoint
-No documentation provided yet.
+```py
+def WindowFromPoint(point: tuple) -> HWND:
+    ...
+```
+## Description:
+Returns a handle to the window that contains the specified point. Returns a handle to the window if it exists at the specified point, otherwise None.
+## Parameters:
+_point_ tuple
+>    The point to be checked, as a tuple of two integers (x, y).
+
 
 ***
 # rand
