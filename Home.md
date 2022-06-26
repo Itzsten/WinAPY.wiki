@@ -273,7 +273,19 @@ _rgnTuple_ tuple
 
 ***
 # CreateHatchBrush
-No documentation provided yet.
+```py
+def CreateHatchBrush(iHatch: int, color: int) -> HBRUSH:
+    ...
+```
+## Description:
+Creates a logical brush that has the specified hatch pattern and color.
+## Parameters:
+_iHatch_ int
+>    The hatch style of the brush.
+#
+_color_ int
+>    The foreground color of the brush that is used for the hatches. To create a color value, use the RGB function.
+
 
 ***
 # CreatePen
@@ -470,7 +482,22 @@ _hdc_ HDC
 
 ***
 # EnumChildWindows
-No documentation provided yet.
+```py
+def EnumChildWindows(hwnd: HWND, callback: FunctionType, lParam: AnyType) -> NoneType:
+    ...
+```
+## Description:
+Enumerates the child windows that belong to the specified parent window by passing the handle to each child window, in turn, to the specified callback function. The callback function should look like this; ``def callback(hwnd, lparam)``.
+## Parameters:
+_hwnd_ HWND
+>    Handle to a window to enumerate, or None
+#
+_callback_ FunctionType
+>    Callback function to be called for every child window found with two arguments commonly named ``hWnd, lParam``.
+#
+_lParam_ AnyType
+>    [optional] This argument will be passed as the lParam value for the callback function, default is set to None.
+
 
 ***
 # EqualRgn
