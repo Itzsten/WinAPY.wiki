@@ -539,15 +539,60 @@ _hbr_ HBRUSH
 
 ***
 # FillRgn
-No documentation provided yet.
+```py
+def FillRgn(hdc: HDC, rgn: HRGN, brush: HBRUSH) -> bool:
+    ...
+```
+## Description:
+Fills the specified region using the given brush.
+## Parameters:
+_hdc_ HDC
+>    Handle to a device context
+#
+_rgn_ HRGN
+>    Region to be filled
+#
+_brush_ HBRUSH
+>    Brush to paint the region with
+
 
 ***
 # FlattenPath
-No documentation provided yet.
+```py
+def FlattenPath(hdc: HDC) -> bool:
+    ...
+```
+## Description:
+Transforms any curves in the path that is selected into the current device context, turning curves into sequences of lines.
+## Parameters:
+_hdc_ HDC
+>    Handle to a device context
+
 
 ***
 # FrameRgn
-No documentation provided yet.
+```py
+def FrameRgn(hdc: HDC, rgn: HRGN, hbr: HBRUSH, w: int, h: int) -> bool:
+    ...
+```
+## Description:
+Draws a border around the specified region by using the specified brush.
+## Parameters:
+_hdc_ HDC
+>    Handle to a device context
+#
+_rgn_ HRGN
+>    Handle to a region to be drawn a border around it
+#
+_hbr_ HBRUSH
+>    Brush to paint the border with
+#
+_w_ int
+>    Width of vertical brush strokes.
+#
+_h_ int
+>    Height of horizontal brush strokes.
+
 
 ***
 # GdiGetBatchLimit
@@ -952,7 +997,22 @@ No documentation provided yet.
 
 ***
 # LineTo
-No documentation provided yet.
+```py
+def LineTo(hdc: HDC, x: int, y: int) -> bool:
+    ...
+```
+## Description:
+Draws a line from the current position up to, but not including, the specified point.
+## Parameters:
+_hdc_ HDC
+>    Handle to a device context
+#
+_x_ int
+>    X-coordinate of the line
+#
+_y_ int
+>    Y-coordinate of the line
+
 
 ***
 # LoadCursor
@@ -1004,7 +1064,46 @@ No documentation provided yet.
 
 ***
 # MaskBlt
-No documentation provided yet.
+```py
+def MaskBlt(hdcDest: hdc, xDest: int, yDest: int, width: int, height: int, hdcSrc: hdc, xSrc: int, ySrc: int, hbmMask: HBITMAP, xMask: int, yMask: int) -> bool:
+    ...
+```
+## Description:
+Combines the color data for the source and destination bitmaps using the specified mask and raster operation.
+## Parameters:
+_hdcDest_ hdc
+>    Handle to the destination device context.
+#
+_xDest_ int
+>    The x-coordinate, in logical units, of the upper-left corner of the source rectangle.
+#
+_yDest_ int
+>    The y-coordinate, in logical units, of the upper-left corner of the source rectangle.
+#
+_width_ int
+>    The width, in logical units, of the source rectangle.
+#
+_height_ int
+>    The height, in logical units, of the source rectangle.
+#
+_hdcSrc_ hdc
+>    Handle to the source device context.
+#
+_xSrc_ int
+>    The x-coordinate, in logical units, of the upper-left corner of the source bitmap.
+#
+_ySrc_ int
+>    The y-coordinate, in logical units, of the upper-left corner of the source bitmap.
+#
+_hbmMask_ HBITMAP
+>    A handle to a monochrome bitmap that is used to mask the colors of the source rectangle.
+#
+_xMask_ int
+>    The x-coordinate, in logical units, of the upper-left corner of the monochrome bitmap.
+#
+_yMask_ int
+>    The y-coordinate, in logical units, of the upper-left corner of the monochrome bitmap.
+
 
 ***
 # MessageBeep
@@ -1024,7 +1123,19 @@ No documentation provided yet.
 
 ***
 # PaintRgn
-No documentation provided yet.
+```py
+def PaintRgn(hdc: HDC, rgn: HRGN) -> bool:
+    ...
+```
+## Description:
+Paints the specified region by using the brush currently selected into the device context.
+## Parameters:
+_hdc_ HDC
+>    Handle to a device context
+#
+_rgn_ HRGN
+>    Region to be painted
+
 
 ***
 # PatBlt
@@ -1106,7 +1217,43 @@ _yr2_ int
 
 ***
 # PlgBlt
-No documentation provided yet.
+```py
+def PlgBlt(hdcDst: hdc, points: tuple, hdcSrc: hdc, xSrc: int, ySrc: int, width: int, height: int, bitmap: HBITMAP, xMask: int, yMask: int) -> bool:
+    ...
+```
+## Description:
+Performs a bit-block transfer of the bits of color data from the specified rectangle in the source device context to the specified parallelogram in the destination device context. If the given bitmask handle identifies a valid monochrome bitmap, the function uses this bitmap to mask the bits of color data from the source rectangle.
+## Parameters:
+_hdcDst_ hdc
+>    Handle to the destination device context.
+#
+_points_ tuple
+>    Tuple of three tuples of two ints that identify the parallelogram. Example ``((-10, 10), (20, 0), (10, -10))``.
+#
+_hdcSrc_ hdc
+>    Handle to the source device context.
+#
+_xSrc_ int
+>    The x-coordinate, in logical units, of the upper-left corner of the source rectangle.
+#
+_ySrc_ int
+>    The y-coordinate, in logical units, of the upper-left corner of the source rectangle.
+#
+_width_ int
+>    The width, in logical units, of the source rectangle.
+#
+_height_ int
+>    The height, in logical units, of the source rectangle.
+#
+_bitmap_ HBITMAP
+>    None or a handle to a monochrome bitmap that is used to mask the colors of the source rectangle.
+#
+_xMask_ int
+>    The x-coordinate, in logical units, of the upper-left corner of the monochrome bitmap.
+#
+_yMask_ int
+>    The y-coordinate, in logical units, of the upper-left corner of the monochrome bitmap.
+
 
 ***
 # RGB
