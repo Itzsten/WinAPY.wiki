@@ -512,7 +512,7 @@ _cWidth_ int
 >    The width of the pen. If the pen type is ``PS_COSMETIC`` it should be set to 1.
 #
 _logBrush_ tuple
->    Tuple containing 3 elements
+>    Tuple containing 3 elements; style, color and a hatch brush.
 #
 _pstyle_ tuple
 >    Tuple of maximum 16 ints that specifies an user-defined style, or None.
