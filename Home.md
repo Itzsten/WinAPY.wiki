@@ -1303,7 +1303,7 @@ def RedrawWindow(hwnd: HWND, rect: tuple, region: HRGN, flags: int) -> bool:
     ...
 ```
 ## Description:
-Returns a handle to one of the stock pens, brushes, fonts, or palettes.
+Redraws a portion or the entire specified window.
 ## Parameters:
 _hwnd_ HWND
 >    Handle to a window, or None
