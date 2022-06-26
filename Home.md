@@ -481,31 +481,22 @@ def DrawIconEx(hdc: HDC, x: int, y: int, icon: HICON, width: int, height: int, f
 Draws an icon or cursor into the specified device context performing the specified raster operations, and stretching or compressing the icon or cursor as specified.
 ## Parameters:
 _hdc_ HDC
->    Handle to a device context
 #
 _x_ int
->    The X-position to draw the icon at
 #
 _y_ int
->    The Y-position to draw the icon at
 #
 _icon_ HICON
->    The icon to be drawn
 #
 _width_ int
->    The logical width of the icon or cursor.
 #
 _height_ int
->    The logical height of the icon or cursor.
 #
 _frame_ int
->    The index of the frame to draw, if hIcon identifies an animated cursor. This parameter is ignored if the icon argument does not identify an animated cursor.
 #
 _brush_ HBRUSH
->    A handle to a brush that the system uses for flicker-free drawing, or None.
 #
 _diFlags_ int
->    Additional flags
 
 
 ***
@@ -518,16 +509,12 @@ def Ellipse(left: int, top: int, right: int, bottom: int) -> bool:
 Draws an ellipse using the current brush on the specified device context.
 ## Parameters:
 _left_ int
->    Left offset of ellipse
 #
 _top_ int
->    Top offset of ellipse
 #
 _right_ int
->    Right offset of ellipse
 #
 _bottom_ int
->    Bottom offset of ellipse
 
 
 ***
@@ -572,11 +559,8 @@ def EqualRgn(rgn1: HRGN, rgn2: HRGN) -> bool:
 Checks whether two regions are equal to each other.
 ## Parameters:
 _rgn1_ HRGN
->    The first region to be compared
 #
 _rgn2_ HRGN
->    The second region to be compared
-
 
 ***
 # ExitWindows
