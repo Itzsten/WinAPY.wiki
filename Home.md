@@ -106,7 +106,16 @@ No documentation provided yet.
 
 ***
 # BeginPath
-No documentation provided yet.
+```py
+def BeginPath(hdc: HDC) -> bool:
+    ...
+```
+## Description:
+Opens a path bracket in the specified device context.
+## Parameters:
+_hdc_ HDC
+>    Handle to a device context
+
 
 ***
 # BitBlt
@@ -268,7 +277,22 @@ No documentation provided yet.
 
 ***
 # CreatePen
-No documentation provided yet.
+```py
+def CreatePen(iStyle: int, cWidth: int, color: int) -> HPEN:
+    ...
+```
+## Description:
+Creates a logical pen that has the specified style, width, and color.
+## Parameters:
+_iStyle_ int
+>    The pen style. It can be any one of the following values; ``PS_SOLID, PS_DASH, PS_DOT, PS_DASHDOT, PS_DASHDOTDOT, PS_NULL or PS_INSIDEFRAME``
+#
+_cWidth_ int
+>    The width of the pen
+#
+_color_ int
+>    The color of the pen, commonly returned from the RGB function
+
 
 ***
 # CreatePenIndirect
@@ -424,7 +448,16 @@ _bottom_ int
 
 ***
 # EndPath
-No documentation provided yet.
+```py
+def EndPath(hdc: HDC) -> bool:
+    ...
+```
+## Description:
+Closes a path bracket and selects the path defined by the bracket into the specified device context.
+## Parameters:
+_hdc_ HDC
+>    Handle to a device context
+
 
 ***
 # EnumChildWindows
@@ -460,7 +493,22 @@ No documentation provided yet.
 
 ***
 # FillRect
-No documentation provided yet.
+```py
+def FillRect(hdc: HDC, rect: tuple, hbr: HBRUSH) -> HWND:
+    ...
+```
+## Description:
+Fills a rectangle by using the specified brush.
+## Parameters:
+_hdc_ HDC
+>    Handle to a device context
+#
+_rect_ tuple
+>    Rectangle to be filled; tuple of 4 integers (x1, y1, x2, y2)
+#
+_hbr_ HBRUSH
+>    Brush to paint the rectangle with
+
 
 ***
 # FillRgn
@@ -524,15 +572,42 @@ _color_ int
 
 ***
 # GetBkColor
-No documentation provided yet.
+```py
+def GetBkColor(hdc: HDC) -> int:
+    ...
+```
+## Description:
+Returns the current background mix mode for a specified device context.
+## Parameters:
+_hdc_ HDC
+>    Handle to a device context
+
 
 ***
 # GetBkMode
-No documentation provided yet.
+```py
+def GetBkMode(hdc: HDC) -> int:
+    ...
+```
+## Description:
+Returns the current background mix mode for a specified device context.
+## Parameters:
+_hdc_ HDC
+>    Handle to a device context
+
 
 ***
 # GetClientRect
-No documentation provided yet.
+```py
+def GetClientRect(hdc: HDC) -> tuple:
+    ...
+```
+## Description:
+Returns the coordinates of a window's client area as a tuple of four integers.
+## Parameters:
+_hdc_ HDC
+>    Handle to a device context
+
 
 ***
 # GetCursorInfo
@@ -740,11 +815,29 @@ _int_ nIndex
 
 ***
 # GetTextAlign
-No documentation provided yet.
+```py
+def GetTextAlign(hdc: HDC) -> int:
+    ...
+```
+## Description:
+Returns the text-alignment setting for the specified device context.
+## Parameters:
+_hdc_ HDC
+>    Handle to a device context
+
 
 ***
 # GetTextColor
-No documentation provided yet.
+```py
+def GetTextColor(hdc: HDC) -> int:
+    ...
+```
+## Description:
+Returns the text color for the specified device context.
+## Parameters:
+_hdc_ HDC
+>    Handle to a device context
+
 
 ***
 # GetTopWindow
@@ -936,7 +1029,16 @@ _int_ rop
 
 ***
 # PathToRegion
-No documentation provided yet.
+```py
+def PathToRegion(hdc: HDC) -> HRGN:
+    ...
+```
+## Description:
+Creates a region from the path that is selected into the specified device context.
+## Parameters:
+_hdc_ HDC
+>    Handle to a device context
+
 
 ***
 # Pie
@@ -1064,7 +1166,34 @@ _nSavedDC_ int
 
 ***
 # RoundRect
-No documentation provided yet.
+```py
+def RoundRect(hdc: HDC, x1: int, y1: int, x2: int, y2: int, w: int, h: int) -> bool:
+    ...
+```
+## Description:
+Draws a rectangle with rounded corners.
+## Parameters:
+_hdc_ HDC
+>    Handle to a device context.
+#
+_x1_ int
+>    X coordinate of the upper-left rectangle.
+#
+_y1_ int
+>    Y coordinate of the upper-left rectangle.
+#
+_x2_ int
+>    X coordinate of the down-right rectangle.
+#
+_y2_ int
+>    Y coordinate of the down-right rectangle.
+#
+_w_ int
+>    Horizontal strength of the roundness.
+#
+_h_ int
+>    Vertical strength of the roundness.
+
 
 ***
 # SaveDC
@@ -1081,7 +1210,19 @@ _hdc_ HDC
 
 ***
 # SelectClipPath
-No documentation provided yet.
+```py
+def SelectClipPath(hdc: HDC, mode: int) -> bool:
+    ...
+```
+## Description:
+Selects the current path as a clipping region for a device context, merging the new region with any existing clipping region using the specified mode.
+## Parameters:
+_hdc_ HDC
+>    Handle to a device context
+#
+_mode_ int
+>    RGN_AND, RGN_COPY, RGN_DIFF, RGN_OR or RGN_XOR
+
 
 ***
 # SelectClipRgn
@@ -1114,7 +1255,22 @@ _object_ int
 
 ***
 # SelectPalette
-No documentation provided yet.
+```py
+def SelectPalette(hdc: HDC, hPal: HPALLETE, forceBkgd: bool) -> HPALLETE:
+    ...
+```
+## Description:
+Selects the specified logical palette into a device context.
+## Parameters:
+_hdc_ HDC
+>    Handle to a device context
+#
+_hPal_ HPALLETE
+>    Handle to the logical palette to be selected
+#
+_forceBkgd_ bool
+>    [Optional] Specifies whether the logical palette is forced to be a background palette
+
 
 ***
 # SetArcDirection
@@ -1134,11 +1290,35 @@ _dir_ int
 
 ***
 # SetBkColor
-No documentation provided yet.
+```py
+def SetBkColor(hdc: HDC, mode: int) -> bool:
+    ...
+```
+## Description:
+Sets the background mix mode of the specified device context.
+## Parameters:
+_hdc_ HDC
+>    Handle to a device context
+#
+_mode_ int
+>    OPAQUE or TRANSPARENT
+
 
 ***
 # SetBkMode
-No documentation provided yet.
+```py
+def SetBkMode(hdc: HDC, mode: int) -> bool:
+    ...
+```
+## Description:
+Sets the background mix mode of the specified device context.
+## Parameters:
+_hdc_ HDC
+>    Handle to a device context
+#
+_mode_ int
+>    OPAQUE or TRANSPARENT
+
 
 ***
 # SetCursorPos
@@ -1168,15 +1348,57 @@ _color_ int
 
 ***
 # SetPixelV
-No documentation provided yet.
+```py
+def SetPixelV(hdc: HDC, x: int, y: int, color: int) -> int:
+    ...
+```
+## Description:
+Sets the pixel at the specified coordinate to the specified color.
+## Parameters:
+_hdc_ HDC
+>    Handle to a device context
+#
+_x_ int
+>    The X coordinate of the pixel
+#
+_y_ int
+>    The Y coordinate of the pixel
+#
+_color_ int
+>    The new color of the pixel
+
 
 ***
 # SetPolyFillMode
-No documentation provided yet.
+```py
+def SetPolyFillMode(hdc: HDC, mode: int) -> int:
+    ...
+```
+## Description:
+Sets the polygon fill mode for functions that fill polygons
+## Parameters:
+_hdc_ HDC
+>    Handle to a device context
+#
+_mode_ int
+>    ALTERNATE or WINDING
+
 
 ***
 # SetROP2
-No documentation provided yet.
+```py
+def SetROP2(hdc: HDC, rop2: int) -> int:
+    ...
+```
+## Description:
+Sets the current foreground mix mode and returns the previous value.
+## Parameters:
+_hdc_ HDC
+>    Handle to a device context
+#
+_rop2_ int
+>    The mixing mode
+
 
 ***
 # SetStretchBltMode
@@ -1196,19 +1418,70 @@ _iMode_ int
 
 ***
 # SetTextAlign
-No documentation provided yet.
+```py
+def SetTextAlign(hdc: HDC, align: int) -> int:
+    ...
+```
+## Description:
+Sets the text-alignment flags for the specified device context and returns the previous value.
+## Parameters:
+_hdc_ HDC
+>    Handle to a device context
+#
+_align_ int
+>    The text alignment by using a mask.
+
 
 ***
 # SetTextCharacterExtra
-No documentation provided yet.
+```py
+def SetTextCharacterExtra(hdc: HDC, extra: int) -> int:
+    ...
+```
+## Description:
+Sets the intercharacter spacing for the specified device context. Returns the previous intercharacter spacing.
+## Parameters:
+_hdc_ HDC
+>    Handle to a device context
+#
+_extra_ int
+>    The amount of extra space
+
 
 ***
 # SetTextColor
-No documentation provided yet.
+```py
+def SetTextColor(hdc: HDC, color: int) -> int:
+    ...
+```
+## Description:
+Sets the text color for the specified device context to the specified color.
+## Parameters:
+_hdc_ HDC
+>    Handle to a device context
+#
+_color_ int
+>    Text color
+
 
 ***
 # SetTextJustification
-No documentation provided yet.
+```py
+def SetTextJustification(hdc: HDC, extra: int, count: int) -> bool:
+    ...
+```
+## Description:
+Sets the amount of space the system should add to the break characters in a string of text.
+## Parameters:
+_hdc_ HDC
+>    Handle to a device context
+#
+_extra_ int
+>    The extra space
+#
+_count_ int
+>    The number of break characters in the line
+
 
 ***
 # ShowWindow
@@ -1368,7 +1641,16 @@ _hdc_ HDC
 
 ***
 # WindowFromDC
-No documentation provided yet.
+```py
+def WindowFromDC(hdc: HDC) -> HWND:
+    ...
+```
+## Description:
+Returns a handle to the window associated with the specified display device context.
+## Parameters:
+_hdc_ HDC
+>    Handle to a device context
+
 
 ***
 # WindowFromPhysicalPoint
