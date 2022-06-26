@@ -176,8 +176,6 @@ def CancelDC(hdc: HDC) -> bool:
 Cancels any pending operation on the specified device context.
 ## Parameters:
 _hdc_ HDC
->    A handle to a device context
-
 
 ***
 # Chord
@@ -189,31 +187,22 @@ def Chord(hdc: HDC, x1: int, y1: int, x2: int, y2: int, x3: int, y3: int, x4: in
 Draws a chord outlined by using the current pen and filled by using the current brush.
 ## Parameters:
 _hdc_ HDC
->    Handle to the device context
 #
 _x1_ int
->    X coordinate of the upper-left corner of the bounding rectangle
 #
 _y1_ int
->    Y coordinate of the upper-left corner of the bounding rectangle
 #
 _x2_ int
->    X coordinate of the lower-right corner of the bounding rectangle
 #
 _y2_ int
->    Y coordinate of the lower-right corner of the bounding rectangle
 #
 _x3_ int
->    X coordinate of the endpoint of the radial defining the beginning of the chord
 #
 _y3_ int
->    Y coordinate of the endpoint of the radial defining the beginning of the chord
 #
 _x4_ int
->    X coordinate of the endpoint of the radial defining the end of the chord
 #
 _y4_ int
->    Y coordinate of the endpoint of the radial defining the end of the chord
 
 
 ***
